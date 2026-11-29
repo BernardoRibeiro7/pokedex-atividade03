@@ -42,3 +42,21 @@ main{padding-top:32px}
 .primary{background:#d94f45;border-radius:7px}
 footer{font-size:11px;letter-spacing:.2px}
 @media(max-width:600px){header{padding:24px 18px 28px}.top{align-items:flex-start;gap:15px}main{padding:20px 12px 45px}.tabs{margin-bottom:26px}.grid{gap:8px}.pokemon-card{border-radius:8px}.card-content{padding:12px 8px}.card-content img{height:100px;width:100px}.card-content h3{font-size:16px}.mini-stats div{font-size:9px}.section-heading h2{font-size:22px}.filters input{flex-basis:100%}.filters select{min-width:120px}}
+
+.heading-actions,.detail-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.heading-actions .primary{width:auto;margin:0;padding:10px 15px}
+.detail-actions{margin-top:12px;justify-content:center}
+.detail-actions button,.api-error button,.api-notice button{padding:9px 12px;border:1px solid currentColor;border-radius:9px;background:transparent;color:inherit;cursor:pointer}
+.detail-actions .danger{color:#dc5151}
+.api-error,.api-notice{padding:12px 15px;border:1px solid currentColor;border-radius:10px;margin:12px 0;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.api-error{color:#d44a4a}.api-notice{color:#26a269}
+.editor-modal{max-height:90vh;overflow:auto;text-align:left}
+.editor-form,.editor-form label{display:grid;gap:7px}
+.editor-form{gap:13px;margin-top:15px}
+.editor-form input:not([type=checkbox]){width:100%;box-sizing:border-box;border:1px solid #8793a455;border-radius:8px;background:transparent;color:inherit;padding:10px}
+.editor-stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.editor-form fieldset{border:1px solid #8793a455;border-radius:8px;padding:10px}
+.editor-types{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.editor-types label{display:flex;align-items:center;gap:6px;font-size:.86rem}
+button:disabled{opacity:.55;cursor:not-allowed}
+@media(max-width:600px){.heading-actions{width:100%}.editor-modal{max-height:85vh}}
